@@ -10,7 +10,7 @@
   - **Màn hình Bếp 3D (KDS)** đồng bộ real-time, tra cứu đơn hàng và bảng mô phỏng kiến trúc phân tán & chịu lỗi.
 
 ## 2. Cách chạy nhanh
-### Cách A: Mở trực tiếp giao diện Web 3D (không cần cài đặt)
+### Cách A: Mở trực tiếp giao diện Web  (không cần cài đặt)
 Mở tệp `web/index.html` trực tiếp bằng trình duyệt (Chrome, Edge, Safari, Firefox). Ứng dụng tự động chạy chế độ mô phỏng phân tán đầy đủ ngay trên trình duyệt.
 
 ### Cách B: Chạy toàn bộ Microservices bằng Docker
